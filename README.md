@@ -69,7 +69,7 @@ sudo udpreplay -f capture.pcap -i en0 -t 0 -s 0.5 -l
 Loop continuously with a 5 second delay between iterations.
 
 ```bash
-sudo udpreplay -f capture.pcap -i en0 -l -D 5
+sudo udpreplay -f capture.pcap -i en0 -l 5
 ```
 
 Replay first 100 packets with verbose output.
