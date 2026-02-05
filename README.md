@@ -60,7 +60,7 @@ Replay as fast as possible to a specific destination.
 sudo udpreplay -f capture.pcap -i lo0 -t -1 -d 127.0.0.1 -p 5000
 ```
 
-Replay at 2x speed (0.5 = half the delay), looping continuously.
+Replay at half (0.5) of the speed in the PCAP, looping continuously.
 
 ```bash
 sudo udpreplay -f capture.pcap -i en0 -t 0 -s 0.5 -l
